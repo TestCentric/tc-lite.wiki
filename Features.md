@@ -11,9 +11,6 @@ Although subject to change, the following is a list of some planned features:
  * Parallel execution of tests
  * Randomization of test ordering with the ability to repeat ordering for any run.
 
-
-For more information, see the [TC-Lite Wiki](https://github.com/TestCentric/tc-lite/wiki), which is being used to document the design.
-
 #### Assertions
 
 * A set of "Constraint-based" asserts in the fluent style, similar to NUnitLite and NUnit, i.e. `Assert.That(x, Is.EqualTo(42))`
