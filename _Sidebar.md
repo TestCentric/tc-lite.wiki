@@ -1,3 +1,3 @@
-* [Home]
-  * [Features]
-  * [Usage]
+* [[Home]]
+  * [[Features]]
+  * [[Usage]]
