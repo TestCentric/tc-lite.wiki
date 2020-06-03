@@ -7,12 +7,6 @@ It aims to provide a very simple approach to testing in which a single test asse
 written in the form of a console application, referencing only the test framework and the
 software being tested. This allows tests to be deployed very easily by copying a few files.
 
-The TC-Lite assembly will contain both the test framework and a console runner. The executable
-test assembly will invoke the runner from it's `Main()` with a single line of code, as follows:
-
-```
-public int Main(string[] args)
-{
-    return TestRunner.Execute(args);
-}
-```
+TC-Lite is intended as a framework for writing and running unit tests, more specifically, micro-tests.
+Its feature set will be oriented toward that usage. Of course, TC-Lite stands for "TestCentric Lite" and
+it's possible there will be a more complete TestCentric framework in the future.
