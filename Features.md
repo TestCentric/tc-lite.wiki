@@ -1,7 +1,3 @@
-TC-Lite is intended as a framework for writing and running unit tests, more specifically, micro-tests.
-Its feature set will be oriented toward that usage. Of course, TC-Lite stands for "TestCentric Lite" and
-it's possible there will be a more complete TestCentric framework in the future.
-
 Although subject to change, the following is a list of some planned features:
 
  * Fluent Assertion syntax based primarily on Generic methods to avoid boxing.
