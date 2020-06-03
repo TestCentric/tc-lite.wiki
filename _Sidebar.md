@@ -1,3 +1,3 @@
-* [[Home]]
+* [[TC‐Lite]]
   * [[Features]]
   * [[Usage]]
