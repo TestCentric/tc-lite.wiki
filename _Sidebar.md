@@ -1,4 +1,4 @@
-### Project Vision
-* **[[TC‐Lite]]**
+### TC‐Lite Project Vision
+* **[[Home]]**
   * **[[Features]]**
   * **[[Usage]]**
