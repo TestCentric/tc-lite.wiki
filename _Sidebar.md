@@ -1,3 +1,3 @@
-* [[TC‐Lite]]
-  * [[Features]]
-  * [[Usage]]
+[[TC‐Lite]]
+* [[Features]]
+* [[Usage]]
