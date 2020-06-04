@@ -1,5 +1,5 @@
 ### Project Vision
 * **[[TC‐Lite|Home]]**
-  * **[[Concepts]]**
+  * **[[Concepts|concepts-and-definitions]]**
   * **[[Features]]**
   * **[[Usage]]**
